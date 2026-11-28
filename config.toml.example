@@ -1,0 +1,10 @@
+mpv = "G:\\Apps\\Scoop\\apps\\mpv\\current\\mpv.exe"
+# Optional extra mpv flags:
+# args = "--force-window=immediate"
+
+# Optional URL whitelist (prefix match).
+# Leave empty [] or commented out to allow all URLs.
+whitelist = [
+    "http://192.168.18.5:43211",
+    "https://test-streams.mux.dev"
+]
