@@ -25,8 +25,8 @@ Uses a dedicated `simple-mpv-protocol://` scheme, accepts raw URLs (`simple-mpv-
    # If non-empty, ONLY URLs starting with these entries will be opened.
    # Leave empty [] or commented out to allow all URLs.
    whitelist = [
-       "[http://192.168.18.5:43211](http://192.168.18.5:43211)",
-       "[https://test-streams.mux.dev](https://test-streams.mux.dev)"
+       "http://192.168.18.5:43211",
+       "https://test-streams.mux.dev"
    ]
    ```
 3. **Register the Protocol:**
